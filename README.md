@@ -368,6 +368,8 @@ cd frontend && npm ci && npm test && npm run build && npm run lint
 dotnet publish src/Vessel -c Release -r win-x64 --self-contained -p:PublishSingleFile=true
 ```
 
+Why I built Vessel is in the blog post [What went over the wire](https://spencerclark.dev/blog/why-i-built-vessel/).
+
 See [`docs/brief.md`](docs/brief.md) for the product overview,
 [`docs/architecture.md`](docs/architecture.md) for the design, and
 [`CONTRIBUTING.md`](CONTRIBUTING.md) to get involved. Vessel is licensed under
